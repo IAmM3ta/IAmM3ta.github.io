@@ -1,3 +1,10 @@
 User-agent: *
 Allow: /
+
+# Publications, Meollo, and metta-thomas-research (those two have no sitemap of their own).
 Sitemap: https://iamm3ta.github.io/sitemap.xml
+# Project sites on this host. Crawlers read robots.txt only at the host root,
+# so these directives are what make the project sitemaps discoverable.
+Sitemap: https://iamm3ta.github.io/ledgerwright-templates/sitemap.xml
+Sitemap: https://iamm3ta.github.io/memetic-media/sitemap.xml
+Sitemap: https://iamm3ta.github.io/memetic-visuals/sitemap.xml
